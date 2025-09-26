@@ -1,0 +1,24 @@
+{
+    "epic_name": "user-notifications",
+    "initialized_at": "2025-09-24T15:56:07Z",
+    "last_updated": "2025-09-24T15:56:07Z",
+    "version": "1.0",
+    "agents": [],
+    "context_data": {
+        "architecture_patterns": [],
+        "implementation_guidance": [],
+        "validation_checkpoints": [],
+        "dependency_map": {}
+    },
+    "compression_info": {
+        "original_size": 0,
+        "compressed_size": 0,
+        "compression_ratio": 1.0,
+        "last_compressed": null
+    },
+    "pruning_info": {
+        "last_pruned": null,
+        "items_pruned": 0,
+        "pruning_criteria": ["relevance", "recency", "frequency"]
+    }
+}

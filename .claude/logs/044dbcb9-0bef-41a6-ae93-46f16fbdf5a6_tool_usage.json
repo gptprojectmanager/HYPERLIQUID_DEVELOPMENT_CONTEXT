@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": "2025-09-23T18:14:43.361734",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:14:51.491771",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:14:54.909622",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:15:00.626320",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:15:08.821555",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:15:13.168279",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:15:18.059859",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:15:24.338025",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:32.111990",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:38.354856",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:42.698420",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:46.454486",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:52.072727",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:16:57.403668",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:17:22.417840",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:17:29.119630",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:18:00.795865",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:18:08.587791",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:19:49.271048",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:20:36.934412",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:20:54.076757",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:21:55.709223",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:21:59.884903",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:22:06.241708",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:22:09.630278",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:22:16.343463",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:22:22.299258",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:08.877951",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:12.577898",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:18.011964",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:34.652656",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:39.300906",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:43.213633",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:48.945327",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:23:55.413607",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:00.127906",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:03.945348",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:09.877146",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:15.281424",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:19.556206",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:27.056413",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:32.593785",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:48.784066",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:24:54.680144",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:25:02.039877",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:25:06.878354",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:25:12.330260",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:25:33.867021",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:26:13.092695",
+    "tool_name": "Task",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:26:18.294374",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:26:29.512043",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:28:00.247105",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:18.327967",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:23.767884",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:29.761164",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:34.683718",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:40.958455",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:47.995225",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:54.054714",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:32:59.748056",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:33:07.484147",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:33:13.632422",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:11.908145",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:17.710656",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:36.528552",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:41.066260",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:45.543460",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:52.602932",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:42:57.592397",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:43:03.168333",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:43:41.218520",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:43:48.713139",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:43:55.693480",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:44:43.558058",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:44:50.662711",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:44:57.390351",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.278739",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:46:07.984523",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:46:12.139876",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:46:20.341127",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:46:27.064931",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:48:51.971605",
+    "tool_name": "Write",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:48:56.481014",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:03.077467",
+    "tool_name": "Bash",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:09.103277",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:22.276336",
+    "tool_name": "Task",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:43.232618",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:50.727386",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:54.640817",
+    "tool_name": "Glob",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:49:58.005177",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:03.662506",
+    "tool_name": "Glob",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:07.014024",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:11.451232",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:22.137147",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:29.330723",
+    "tool_name": "TodoWrite",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:50:33.764078",
+    "tool_name": "Glob",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:52:04.552909",
+    "tool_name": "Grep",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:53:34.308221",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:53:43.944857",
+    "tool_name": "Glob",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  },
+  {
+    "timestamp": "2025-09-23T18:53:50.510772",
+    "tool_name": "Read",
+    "session_id": "044dbcb9-0bef-41a6-ae93-46f16fbdf5a6",
+    "success": true
+  }
+]

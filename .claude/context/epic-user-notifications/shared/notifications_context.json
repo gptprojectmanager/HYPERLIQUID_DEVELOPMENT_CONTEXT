@@ -1,0 +1,39 @@
+{
+        "feature_name": "user-notifications",
+        "project_root": ".",
+        "generated_at": "2025-09-24T15:56:25Z",
+        "confidence_score": 8,
+        "confidence_threshold": 8,
+        "analysis_results": {
+            "codebase_analysis": {
+        "architecture_patterns": ["MVC", "Repository Pattern", "Dependency Injection"],
+        "similar_features": [],
+        "code_style": "Standard JavaScript/Python conventions",
+        "technology_stack": ["Node.js", "Express", "MongoDB", "Jest"],
+        "integration_points": ["API endpoints", "Database models", "Frontend components"],
+        "complexity_score": 6,
+        "testing_coverage": 85
+    },
+            "documentation_analysis": {
+        "api_docs": "Swagger documentation available",
+        "database_schema": "MongoDB collections documented",
+        "config_files": "Environment variables documented",
+        "deployment_docs": "Docker setup documented",
+        "user_guides": "Basic user documentation",
+        "architecture_decisions": "Limited ADR documentation",
+        "external_dependencies": ["GitHub API", "SendGrid", "Stripe"]
+    }
+        },
+        "scoring_weights": {
+            "codebase": 0.4,
+            "documentation": 0.3,
+            "architecture": 0.2,
+            "dependencies": 0.1
+        },
+        "recommendations": {
+            "implementation_approach": "Follow existing patterns identified in analysis",
+            "integration_strategy": "Use existing architecture patterns and APIs",
+            "testing_approach": "Follow established testing patterns",
+            "documentation_updates": "Update API docs and user guides"
+        }
+    }

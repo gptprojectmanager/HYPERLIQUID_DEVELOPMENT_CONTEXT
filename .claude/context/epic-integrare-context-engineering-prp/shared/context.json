@@ -1,0 +1,28 @@
+{
+  "epic_name": "integrare-context-engineering-prp",
+  "initialized_at": "2025-09-23T22:52:57Z",
+  "last_updated": "2025-09-23T22:53:23Z",
+  "version": "1.0",
+  "agents": [],
+  "context_data": {
+    "architecture_patterns": [],
+    "implementation_guidance": [],
+    "validation_checkpoints": [],
+    "dependency_map": {}
+  },
+  "compression_info": {
+    "original_size": 0,
+    "compressed_size": 644,
+    "compression_ratio": 0.965,
+    "last_compressed": "2025-09-23T22:53:15Z"
+  },
+  "pruning_info": {
+    "last_pruned": "2025-09-23T22:53:23Z",
+    "items_pruned": 0,
+    "pruning_criteria": [
+      "relevance",
+      "recency",
+      "frequency"
+    ]
+  }
+}
